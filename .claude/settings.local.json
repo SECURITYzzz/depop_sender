@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import py_compile; py_compile.compile\\('db.py', doraise=True\\); py_compile.compile\\('depop_sender.py', doraise=True\\); py_compile.compile\\('ads_power.py', doraise=True\\); py_compile.compile\\('main.py', doraise=True\\); print\\('All files compile OK'\\)\")",
+      "Bash(venv/Scripts/pythonw.exe main.py)",
+      "Bash(powershell.exe -Command 'Add-Type -AssemblyName System.Windows.Forms,System.Drawing; $b=New-Object System.Drawing.Bitmap\\([System.Windows.Forms.Screen]::PrimaryScreen.Bounds.Width,[System.Windows.Forms.Screen]::PrimaryScreen.Bounds.Height\\); $g=[System.Drawing.Graphics]::FromImage\\($b\\); $g.CopyFromScreen\\(0,0,0,0,$b.Size\\); $b.Save\\('\\\\''C:/Users/Adam/screenshot_gui.png'\\\\''\\)')",
+      "Bash(taskkill /F /IM pythonw.exe)",
+      "Bash(taskkill /F /IM python.exe /FI \"WINDOWTITLE eq Depop Sender\")",
+      "Bash(powershell.exe -Command 'Add-Type -AssemblyName System.Windows.Forms,System.Drawing; $b=New-Object System.Drawing.Bitmap\\([System.Windows.Forms.Screen]::PrimaryScreen.Bounds.Width,[System.Windows.Forms.Screen]::PrimaryScreen.Bounds.Height\\); $g=[System.Drawing.Graphics]::FromImage\\($b\\); $g.CopyFromScreen\\(0,0,0,0,$b.Size\\); $b.Save\\('\\\\''C:/Users/Adam/screenshot_gui2.png'\\\\''\\)')",
+      "Bash(python -c \"import py_compile; py_compile.compile\\('main.py', doraise=True\\); py_compile.compile\\('ads_power.py', doraise=True\\); print\\('OK'\\)\")",
+      "Bash(powershell.exe -Command 'Add-Type -AssemblyName System.Windows.Forms,System.Drawing; $b=New-Object System.Drawing.Bitmap\\([System.Windows.Forms.Screen]::PrimaryScreen.Bounds.Width,[System.Windows.Forms.Screen]::PrimaryScreen.Bounds.Height\\); $g=[System.Drawing.Graphics]::FromImage\\($b\\); $g.CopyFromScreen\\(0,0,0,0,$b.Size\\); $b.Save\\('\\\\''C:/Users/Adam/screenshot_gui3.png'\\\\''\\)')",
+      "Bash(powershell.exe -Command ' *)",
+      "Bash(powershell.exe -Command 'Add-Type -AssemblyName System.Windows.Forms,System.Drawing; $b=New-Object System.Drawing.Bitmap\\([System.Windows.Forms.Screen]::PrimaryScreen.Bounds.Width,[System.Windows.Forms.Screen]::PrimaryScreen.Bounds.Height\\); $g=[System.Drawing.Graphics]::FromImage\\($b\\); $g.CopyFromScreen\\(0,0,0,0,$b.Size\\); $b.Save\\('\\\\''C:/Users/Adam/screenshot_gui4.png'\\\\''\\)')",
+      "Bash(powershell.exe -Command 'Add-Type -AssemblyName System.Windows.Forms,System.Drawing; $b=New-Object System.Drawing.Bitmap\\([System.Windows.Forms.Screen]::PrimaryScreen.Bounds.Width,[System.Windows.Forms.Screen]::PrimaryScreen.Bounds.Height\\); $g=[System.Drawing.Graphics]::FromImage\\($b\\); $g.CopyFromScreen\\(0,0,0,0,$b.Size\\); $b.Save\\('\\\\''C:/Users/Adam/screenshot_gui5.png'\\\\''\\)')",
+      "Bash(python -c \"import py_compile; py_compile.compile\\('main.py', doraise=True\\); py_compile.compile\\('ads_power.py', doraise=True\\); py_compile.compile\\('depop_sender.py', doraise=True\\); print\\('OK'\\)\")",
+      "Bash(powershell.exe -Command 'Add-Type -AssemblyName System.Windows.Forms,System.Drawing; $b=New-Object System.Drawing.Bitmap\\([System.Windows.Forms.Screen]::PrimaryScreen.Bounds.Width,[System.Windows.Forms.Screen]::PrimaryScreen.Bounds.Height\\); $g=[System.Drawing.Graphics]::FromImage\\($b\\); $g.CopyFromScreen\\(0,0,0,0,$b.Size\\); $b.Save\\('\\\\''C:/Users/Adam/screenshot_gui6.png'\\\\''\\)')",
+      "Bash(python -c \"import main; import ads_power; import depop_sender; import db; print\\('OK'\\)\")",
+      "Bash(python -c \"import main; print\\('OK'\\)\")"
+    ]
+  }
+}
